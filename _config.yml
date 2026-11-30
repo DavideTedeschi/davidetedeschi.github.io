@@ -23,7 +23,7 @@ repository               : "DavideTedeschi/davidetedeschi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Davide Tedeschi"
   pronouns         : # example: "she/her"  
   bio              : "Tenure-track Assistant Professor in Experimental Condensed Matter Physics, University of L'Aquila"
