@@ -12,7 +12,7 @@ I am a tenure-track assistant professor in Experimental Condensed Matter Physics
 
 ## News
 
-* **Dec 2026**: We took part in the in-person kick-off meeting of the QuantERA project SiNPhoni at the University of Oviedo, where we presented our work on ultrafast spectroscopy of moiré excitons.
+* **Dec 2026**: We took part in the in-person kick-off meeting of the QuantERA project SiNPhoni at the University of Oviedo, where I presented how our ultrafast spectroscopy of moiré excitons will contribute to the project.
 * **Nov 2026**: At IPC 2026 in Denver, I served as Topic Chair and presented work on femtosecond self-diffraction and Raman quantification of intracellular nanoplastics.
 * **Oct 2026**: Our paper [Quantifying cellular nanoplastics accumulation using Raman microscopy](https://doi.org/10.1021/acsomega.6c06443) has been published in *ACS Omega*.
 * **Oct 2026**: At NANOP 2026 in Rome, I presented our work on electron depletion in harmonic generation from an epsilon-near-zero (ENZ) material.

@@ -5,7 +5,7 @@ title: "News"
 author_profile: true
 ---
 
-* **Dec 2026**: on 7 December the partners of the QuantERA III project SiNPhoni met in person for the first time, at the kick-off meeting hosted by the Faculty of Sciences of the University of Oviedo (Spain). Our group presented its contribution on ultrafast spectroscopy of moiré excitons, alongside the University of Oviedo, TU Delft, Sapienza University of Rome, the Institute of Physics of the Czech Academy of Sciences, Vorarlberg University of Applied Sciences, TESTTEC GmbH, the University of Marburg and IMDEA Nanociencia.
+* **Dec 2026**: on 7 December the partners of the QuantERA III project SiNPhoni met in person for the first time, at the kick-off meeting hosted by the Faculty of Sciences of the University of Oviedo (Spain). I presented the contribution our group will bring to the project with ultrafast spectroscopy of moiré excitons, alongside the talks of the University of Oviedo, TU Delft, Sapienza University of Rome, the Institute of Physics of the Czech Academy of Sciences, Vorarlberg University of Applied Sciences, TESTTEC GmbH, the University of Marburg and IMDEA Nanociencia.
 * **Nov 2026**: at the IEEE Photonics Conference (IPC 2026) in Denver, where I also served as Topic Chair, I presented two talks: "Femtosecond self-diffraction as a measure of the nonlinear response spectrum" and "Raman microscopy as a tool to quantify intracellular nanoplastics accumulation".
 * **Oct 2026**: talk at NANOP 2026 in Rome on "The key role of electron depletion in second- and third-harmonic generation from an ENZ material".
 * **Oct 2026**: our paper [Quantifying cellular nanoplastics accumulation using Raman microscopy](https://doi.org/10.1021/acsomega.6c06443) has been published in *ACS Omega*.
