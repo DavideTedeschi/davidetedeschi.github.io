@@ -158,7 +158,7 @@ analytics:
   provider               :  "custom" # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
-  goatcounter            :  "" # GoatCounter site code, e.g. "davidetedeschi" for davidetedeschi.goatcounter.com
+  goatcounter            :  "davidetedeschi" # GoatCounter site code, e.g. "davidetedeschi" for davidetedeschi.goatcounter.com
 
 
 # Reading Files
